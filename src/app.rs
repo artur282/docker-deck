@@ -343,7 +343,7 @@ impl App {
         let mut confirmed = false;
         let mut cancelled = false;
 
-        egui::Modal::new(egui::Id::new("confirm-modal")).show(ui.ctx(), |ui| {
+        egui::Modal::new(egui::Id::unique("confirm-modal")).show(ui.ctx(), |ui| {
             ui.set_min_width(460.0);
             ui.heading(&confirm.title);
             ui.add_space(4.0);
